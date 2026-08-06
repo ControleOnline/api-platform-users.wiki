@@ -52,3 +52,15 @@ Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de d
 ## README migrado do repositorio
 
 - [README](README)
+
+## Fluxos de autenticação e e-mail
+
+| Página | O que documenta |
+| --- | --- |
+| [Links de e-mail públicos (multi-tenant)](Links-de-email-publicos-multi-tenant) | Resolução de URL base para confirmação de conta e recuperação de senha; prioridade de domínio do tenant sobre ENV; white-label |
+
+## Instalação
+
+| Página | O que documenta |
+| --- | --- |
+| [Instalação](Instalacao) | Referências de instalação técnica do módulo |
