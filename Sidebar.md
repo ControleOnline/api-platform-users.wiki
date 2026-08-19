@@ -6,3 +6,4 @@
 * [Links de e-mail públicos (multi-tenant)](Links-de-email-publicos-multi-tenant)
 * [Template de submódulo](Template-Home-Submodulo)
 * [README](README)
+* [Auto-cadastro](https://github.com/ControleOnline/api-platform-people/wiki/Auto-cadastro-Create-Account)
