@@ -70,3 +70,9 @@ Esta pagina deve ser a porta de entrada do modulo. Quando o modulo precisar de d
 ### Cadastro e acesso
 
 - [Auto-cadastro (Create Account)](https://github.com/ControleOnline/api-platform-people/wiki/Auto-cadastro-Create-Account) — criação de `User` no fluxo público orquestrado por people
+
+## Usuários e segurança de criação
+
+| Página | O que documenta |
+| --- | --- |
+| [POST /users — ROLE_HUMAN e vínculo people](POST-users-ROLE-HUMAN) | Security da criação de usuário; payload people em IRI; ligação com Client Details |
